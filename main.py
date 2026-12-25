@@ -93,7 +93,7 @@ class Bot:
 
         if age >= WARM and (age - WARM) % REBALANCE == 0:
             orders.extend(self.rebalance(state, stopped))
-        elif age in (40, 50, 60) and self.orders_sent + len(orders) < 8:
+        elif age in (55, 62, 68) and self.orders_sent + len(orders) < 8:
             orders.extend(self.safeguard(state, stopped))
 
         self.orders_sent += len(orders)
